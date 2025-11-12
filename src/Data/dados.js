@@ -1,0 +1,65 @@
+const devs = [
+  {
+    id: 1,
+    nome: "Marcos Antônio",
+    area: "Full Stack Developer",
+    img: "/src/assets/dev1.jpg",
+    descricao: "Desenvolvedor full stack com foco em React, Node.js e banco de dados NoSQL. Apaixonado por criar soluções escaláveis.",
+    skills: ["React", "Node.js", "MongoDB", "Docker", "TypeScript"],
+    softskills: ["Comunicação", "Trabalho em equipe", "Proatividade"],
+    localizacao: "São Paulo - SP",
+  },
+  {
+    id: 2,
+    nome: "Laura Menezes",
+    area: "Frontend Developer",
+    img: "/src/assets/dev2.jpg",
+    descricao: "Frontend developer especializada em UI/UX e aplicações modernas com Tailwind CSS e Next.js.",
+    skills: ["Next.js", "Tailwind CSS", "Figma", "JavaScript"],
+    softskills: ["Criatividade", "Detalhismo", "Organização"],
+    localizacao: "Florianópolis - SC",
+  },
+  {
+    id: 3,
+    nome: "João Ferreira",
+    area: "Backend Developer",
+    img: "/src/assets/dev3.jpg",
+    descricao: "Backend developer com experiência em APIs REST, segurança de dados e integração com serviços em nuvem.",
+    skills: ["Python", "Django", "PostgreSQL", "AWS"],
+    softskills: ["Liderança", "Pensamento lógico", "Resolução de problemas"],
+    localizacao: "Recife - PE",
+  },
+  {
+    id: 4,
+    nome: "Isabela Souza",
+    area: "Mobile Developer",
+    img: "/src/assets/dev4.jpg",
+    descricao: "Desenvolvedora mobile com foco em Flutter e Kotlin, criando experiências fluidas e intuitivas para Android e iOS.",
+    skills: ["Flutter", "Kotlin", "Firebase", "UX Design"],
+    softskills: ["Empatia", "Colaboração", "Autonomia"],
+    localizacao: "Curitiba - PR",
+  },
+  {
+    id: 5,
+    nome: "Rafael Lima",
+    area: "Data Scientist",
+    img: "/src/assets/dev5.jpg",
+    descricao: "Cientista de dados com ênfase em aprendizado de máquina e análise preditiva aplicada a negócios.",
+    skills: ["Python", "Pandas", "TensorFlow", "Power BI"],
+    softskills: ["Curiosidade", "Pensamento analítico", "Trabalho sob pressão"],
+    localizacao: "Belo Horizonte - MG",
+  },
+  {
+    id: 6,
+    nome: "Camila Duarte",
+    area: "DevOps Engineer",
+    img: "/src/assets/dev6.jpg",
+    descricao: "Engenheira DevOps focada em automação, CI/CD e infraestrutura escalável com Kubernetes.",
+    skills: ["AWS", "Docker", "Kubernetes", "Jenkins"],
+    softskills: ["Responsabilidade", "Proatividade", "Trabalho em equipe"],
+    localizacao: "Porto Alegre - RS",
+  }
+];
+
+
+export default menu
